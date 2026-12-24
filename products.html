@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Sneakers — SNEAKERHUB</title>
+  <meta name="description" content="Browse all 12+ authentic running, basketball, lifestyle, and trail sneakers at SneakerHub. Filter by category, search silhouettes, and sort by price." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/products.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="announcement-bar">
+    FREE EXPRESS SHIPPING OVER $200 &nbsp;&bull;&nbsp; USE CODE <span>DROP20</span> FOR 20% OFF
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="SneakerHub Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+        </span>
+        SNEAKER<span>HUB</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link active">Shop</a>
+        <a href="products.html?filter=new" class="nav-link">Collections</a>
+        <a href="wishlist.html" class="nav-link">Wishlist</a>
+        <a href="cart.html" class="nav-link">Cart</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="wishlist.html" class="icon-btn" aria-label="Wishlist" title="Wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="badge-count empty" data-wishlist-badge>0</span>
+        </a>
+        <a href="cart.html" class="icon-btn" aria-label="Shopping Bag" title="Shopping Bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="badge-count empty" data-cart-badge>0</span>
+        </a>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop"></div>
+    <div class="mobile-drawer-panel" role="dialog" aria-label="Mobile menu">
+      <div class="mobile-drawer-header">
+        <span class="brand-logo">SNEAKER<span>HUB</span></span>
+        <button type="button" class="icon-btn" id="mobileDrawerClose" aria-label="Close navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <nav class="mobile-nav-list" aria-label="Mobile navigation">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="products.html" class="mobile-nav-link active">Shop All Sneakers</a>
+        <a href="products.html?filter=new" class="mobile-nav-link">New Arrivals</a>
+        <a href="wishlist.html" class="mobile-nav-link">Wishlist <span data-wishlist-badge>0</span></a>
+        <a href="cart.html" class="mobile-nav-link">Shopping Bag <span data-cart-badge>0</span></a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Shop All Sneakers</span>
+        </div>
+        <h1 class="page-title">The Complete Sneaker Lineup</h1>
+        <p class="page-subtitle">
+          Engineered runners, iconic hardwood high-tops, all-weather trail shoes, and clean leather lifestyle essentials.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container">
+        <!-- Toolbar: Search, Sort, Category Filters, Collection Chips -->
+        <div class="catalog-toolbar">
+          <div class="toolbar-top">
+            <div class="search-field">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="productSearchInput"
+                placeholder="Search by sneaker name, colorway, or tech..."
+                aria-label="Search sneakers"
+              />
+              <button type="button" class="search-clear-btn" id="searchClearBtn" aria-label="Clear search">&times;</button>
+            </div>
+
+            <select id="sortSelect" class="sort-select" aria-label="Sort sneakers">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="newest">Newest Drops First</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+
+            <span class="results-count" id="resultsCount">Showing 12 sneakers</span>
+          </div>
+
+          <div class="toolbar-filters">
+            <div class="filter-pills" role="group" aria-label="Filter by category">
+              <button type="button" class="filter-pill active" data-filter-category="All">All</button>
+              <button type="button" class="filter-pill" data-filter-category="Running">Running</button>
+              <button type="button" class="filter-pill" data-filter-category="Basketball">Basketball</button>
+              <button type="button" class="filter-pill" data-filter-category="Lifestyle">Lifestyle</button>
+              <button type="button" class="filter-pill" data-filter-category="Trail">Trail</button>
+            </div>
+
+            <div class="collection-toggles" role="group" aria-label="Filter by collection">
+              <button type="button" class="toggle-chip" data-filter-collection="new">New Arrivals</button>
+              <button type="button" class="toggle-chip" data-filter-collection="popular">Popular</button>
+              <button type="button" class="toggle-chip" data-filter-collection="sale">On Sale</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="catalogGrid"></div>
+
+        <!-- Empty Search / Filter State -->
+        <div class="empty-state" id="catalogEmptyState" style="display: none;">
+          <div class="empty-state-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          </div>
+          <h2>No Sneakers Matched Your Filters</h2>
+          <p>Try adjusting your search keywords or resetting the category and collection filters.</p>
+          <button type="button" class="btn btn-primary" id="resetFiltersBtn">Reset All Filters</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+            </span>
+            SNEAKER<span>HUB</span>
+          </a>
+          <p class="footer-desc">
+            A modern destination for precision-engineered running silhouettes, court classics, and everyday minimalist footwear.
+          </p>
+          <div class="social-links">
+            <a href="products.html" class="social-link" aria-label="Instagram">IG</a>
+            <a href="products.html" class="social-link" aria-label="X Twitter">X</a>
+            <a href="products.html" class="social-link" aria-label="YouTube">YT</a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Shop</h3>
+          <ul class="footer-links">
+            <li><a href="products.html">All Sneakers</a></li>
+            <li><a href="products.html?category=Running">Running</a></li>
+            <li><a href="products.html?category=Basketball">Basketball</a></li>
+            <li><a href="products.html?category=Lifestyle">Lifestyle</a></li>
+            <li><a href="products.html?category=Trail">Trail &amp; Outdoor</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Highlights</h3>
+          <ul class="footer-links">
+            <li><a href="products.html?filter=new">New Arrivals</a></li>
+            <li><a href="products.html?filter=popular">Trending Pairs</a></li>
+            <li><a href="products.html?filter=sale">Special Offers</a></li>
+            <li><a href="wishlist.html">Saved Wishlist</a></li>
+            <li><a href="cart.html">Shopping Bag</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Customer Care</h3>
+          <ul class="footer-links">
+            <li><a href="cart.html">Shipping &amp; Delivery</a></li>
+            <li><a href="products.html">Authenticity Guarantee</a></li>
+            <li><a href="cart.html">Returns &amp; Exchanges</a></li>
+            <li><a href="product-details.html?id=aero-stride-x1">Size &amp; Fit Guide</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SNEAKERHUB. All rights reserved.</span>
+        <span>Built with HTML5, CSS3 &amp; Vanilla JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
